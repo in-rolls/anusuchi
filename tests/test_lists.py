@@ -212,9 +212,19 @@ def test_st_geography_and_subgroup_exclusion(st):
         "Goudu (in the Agency tracts)": ("Goudu", "in the Agency tracts"),
         "Nayaks (in the Agency tracts)": ("Nayaks", "in the Agency tracts"),
     }
+    editions = {r["edition_id"] for r in st}
+    assert len(editions) == 4
+    states = {
+        "Garasia": ["Rajasthan"],
+        "Hattee": ["Himachal Pradesh"],
+        "Barmans": ["Assam"],
+        "Goudu": ["Andhra Pradesh", "Telangana"],
+        "Nayaks": ["Andhra Pradesh", "Telangana"],
+    }
     for printed, pair in expected.items():
         rows = [r for r in st if r["name_as_printed"] == printed]
-        assert len({r["edition_id"] for r in rows}) == 4
+        wanted = Counter((e, state) for e in editions for state in states[printed.split()[0]])
+        assert Counter((r["edition_id"], r["state"]) for r in rows) == wanted
         assert {(r["synonym"], r["area_restriction"]) for r in rows} == {pair}
 
 
