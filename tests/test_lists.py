@@ -199,3 +199,59 @@ def test_readme_source_counts_match_the_registry(manifest, registry):
     assert unresolved == len([s for s in registry if not manifest.get(s, {}).get("stored_as")])
     wb = [s for s, r in registry.items() if r["kind"].startswith("wb_obc")]
     assert f"{len(wb)} documents are registered" in text
+
+
+def test_st_geography_and_subgroup_exclusion(st):
+    expected = {
+        "Garasia (excluding Rajput Garasia)": ("Garasia (excluding Rajput Garasia)", ""),
+        "Hattee of Trans Giri area of Sirmour district": (
+            "Hattee",
+            "of Trans Giri area of Sirmour district",
+        ),
+        "Barmans in Cachar": ("Barmans", "in Cachar"),
+        "Goudu (in the Agency tracts)": ("Goudu", "in the Agency tracts"),
+        "Nayaks (in the Agency tracts)": ("Nayaks", "in the Agency tracts"),
+    }
+    editions = {r["edition_id"] for r in st}
+    assert len(editions) == 4
+    states = {
+        "Garasia": ["Rajasthan"],
+        "Hattee": ["Himachal Pradesh"],
+        "Barmans": ["Assam"],
+        "Goudu": ["Andhra Pradesh", "Telangana"],
+        "Nayaks": ["Andhra Pradesh", "Telangana"],
+    }
+    for printed, pair in expected.items():
+        rows = [r for r in st if r["name_as_printed"] == printed]
+        wanted = Counter((e, state) for e in editions for state in states[printed.split()[0]])
+        assert Counter((r["edition_id"], r["state"]) for r in rows) == wanted
+        assert {(r["synonym"], r["area_restriction"]) for r in rows} == {pair}
+
+
+def test_st_area_counts_distinguish_entries_and_synonyms(st):
+    for report in read(LISTS / "st_parse_report.tsv"):
+        rows = [
+            r
+            for r in st
+            if r["edition_id"] == report["edition_id"] and r["area_restriction"] and r["synonym"]
+        ]
+        entries = {(r["state"], r["section"], r["entry_no"]) for r in rows}
+        assert int(report["n_area_entries"]) == len(entries)
+        assert int(report["n_area_synonyms"]) == len(rows)
+        if report["edition_id"] == "st_list_current-072":
+            assert (len(entries), len(rows)) == (45, 81)
+
+
+def test_madhya_pradesh_entry_16_preserves_the_two_names(st):
+    # The Fourth Schedule of Act 28 of 2000, Part VIII,
+    # separates the names even where the ministry's later lists lose the comma.
+    for edition in {r["edition_id"] for r in st}:
+        names = [
+            r["synonym"]
+            for r in st
+            if r["edition_id"] == edition
+            and r["state"] == "Madhya Pradesh"
+            and r["entry_no"] == "16"
+        ]
+        assert "Sonjhari Jhareka" not in names
+        assert names[names.index("Raj") + 1 : names.index("Thatia")] == ["Sonjhari", "Jhareka"]

@@ -92,11 +92,13 @@ is legally **not** SC, while `କନ୍ଧ ଖ୍ରୀଷ୍ଟିୟାନ` �
 still ST. A crosswalk that reads only the caste half of the label gets one of
 those wrong.
 
-**Many entries are scheduled only in named places.** 40 of 756 ST entries carry
-an area restriction: Gujarat's *Kunbi* only in the Dangs district, Andhra's
-*Dhulia, Paiko, Putiya* only in Vishakhapatnam and Vijayanagaram. Category is
-therefore a function of *(label, district)*, not of label alone, which is why
-`area_restriction` is its own column.
+**Many entries are scheduled only in named places.** In the 2025 edition the
+parser extracts place qualifiers for 45 of 756 ST entries, covering 81 synonym
+rows. Examples include Gujarat's *Kunbi* in the Dangs district and Andhra's
+*Dhulia, Paiko, Putiya* in the districts of Vishakhapatnam and Vijayanagaram.
+Check `section` and `name_as_printed` even when `area_restriction` is empty.
+A section heading can apply to many entries. Rajasthan's “excluding Rajput
+Garasia” names a subgroup, so it stays with the name.
 
 ## Pipeline
 
@@ -139,11 +141,17 @@ across 32 States and UTs in the 2025 edition — every State and UT that has
 Scheduled Tribes yields at least one.** It recovers the Order's own synonym lists
 (`Bhottada, Dhotada, Bhotra, Bhatra, Bhattara, Bhotora, Bhatara` is one tribe,
 Odisha entry 5) and the enumerated sub-tribes of the Kuki entries in Assam,
-Meghalaya, Mizoram and Tripura; carries an entry across a page break; splits the
-40 area restrictions, bracketed or parenthesised, into their own column; keeps
-section headings as context, so Assam's two sections each numbered from 1 stay
-apart; records the 16 entries printed `Omitted` as numbering gaps rather than as
-tribes; and picks up the entries the Order prints without a number.
+Meghalaya, Mizoram and Tripura. It carries an entry across a page break and
+keeps section headings as context, so Assam's two sections each numbered from
+1 stay apart. It records the 16 entries printed `Omitted` as numbering gaps and
+picks up the entries the Order prints without a number.
+
+The parser looks for places in brackets and parentheses and splits two phrases
+printed without brackets, “in Cachar” and “of Trans Giri area of Sirmour
+district.” The [parse report](lists/st_parse_report.tsv) counts distinct
+entries with an extracted qualifier in `n_area_entries` and their synonym rows
+in `n_area_synonyms`. Neither count includes a separate search for places in
+section headings.
 
 Files of the same Order are typeset differently, so a tribe present in every
 edition can read as dropped in one and back in the next. Three repairs give
@@ -159,8 +167,10 @@ file says:
   erratum stops matching. There are four errata: Chhattisgarh's `Abhuj Maria`
   and `Sonjhari Jhareka`, which Act 13 of 2023 prints as `Abujh Maria` and
   `Sonjhari, Jhareka`; Karnataka's `Bhil Garasia Dholi Bhil`, which loses its
-  comma in the 2024 files; and Madhya Pradesh's `Sonjhari Jhareka`, which only
-  the 2025 file splits.
+  comma in the 2024 files; and Madhya Pradesh's `Sonjhari, Jhareka`, which
+  the 2023 and both 2024 files join. The 2025 file agrees with the
+  [Fourth Schedule of Act 28 of 2000](https://indiacode.gov.in/server/api/core/bitstreams/6d116c6b-67d7-4083-9b84-9b21be15c618/content#page=1),
+  Part VIII, entry 16.
 - Spacing and capitals that differ between files (`Borokachari`, `Boro
   kachari`) take the form most editions print, the latest breaking a tie.
 
@@ -319,8 +329,6 @@ recorded rather than corrected in place: `state` carries the canonical name and
   November 2024 and 2025 editions do not. Its date comes from its file name
   alone, so where it falls in that sequence is unconfirmed. None of the 2024
   amendment Acts adds or removes it.
-- Madhya Pradesh's `Sonjhari Jhareka` is corrected to one name, the form three
-  of four files print, but no Act for Madhya Pradesh is stored to settle it.
 - West Bengal's notifications before 2025 are scans with no text layer and are
   stored but not read; the 2010 Category A/B split is therefore not in `lists/`.
   Corrigendum 1172-BCW/MR-38/2025, which the 2025 list cites for four classes,

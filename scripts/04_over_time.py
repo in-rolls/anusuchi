@@ -247,7 +247,7 @@ def draw_counts(counts: list[dict], dates: list[str], path: Path) -> None:
         fontsize=10,
         loc="left",
     )
-    axes.margins(x=0.08)
+    axes.margins(x=0.08, y=0.12)
     axes.legend(frameon=False, fontsize=9)
     axes.grid(axis="y", alpha=0.25)
     for spine in ("top", "right"):
