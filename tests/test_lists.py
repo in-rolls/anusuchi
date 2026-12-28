@@ -240,3 +240,18 @@ def test_st_area_counts_distinguish_entries_and_synonyms(st):
         assert int(report["n_area_synonyms"]) == len(rows)
         if report["edition_id"] == "st_list_current-072":
             assert (len(entries), len(rows)) == (45, 81)
+
+
+def test_madhya_pradesh_entry_16_preserves_the_two_names(st):
+    # The Fourth Schedule of Act 28 of 2000, Part VIII,
+    # separates the names even where the ministry's later lists lose the comma.
+    for edition in {r["edition_id"] for r in st}:
+        names = [
+            r["synonym"]
+            for r in st
+            if r["edition_id"] == edition
+            and r["state"] == "Madhya Pradesh"
+            and r["entry_no"] == "16"
+        ]
+        assert "Sonjhari Jhareka" not in names
+        assert names[names.index("Raj") + 1 : names.index("Thatia")] == ["Sonjhari", "Jhareka"]

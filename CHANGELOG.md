@@ -8,6 +8,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- Split Sonjhari and Jhareka in Madhya Pradesh entry 16 in all four ST
+  editions, adding one synonym per edition without changing entry counts.
 - Keep the Rajput Garasia exclusion with the name and extract place qualifiers
   for Goudu, Nayaks, Barmans and Hattee in all four ST editions. The parse
   report replaces `n_area_restricted` with separate entry and synonym counts.
