@@ -15,7 +15,7 @@ st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		6	Gond	1	Gond,
 st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		6	Naikpod	2	Gond, Naikpod, Rajgond, Koitur			st_list_archived-007	1
 st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		6	Rajgond	3	Gond, Naikpod, Rajgond, Koitur			st_list_archived-007	1
 st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		6	Koitur	4	Gond, Naikpod, Rajgond, Koitur			st_list_archived-007	1
-st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		7	Goudu (in the Agency tracts)	1	Goudu (in the Agency tracts)			st_list_archived-007	1
+st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		7	Goudu	1	Goudu (in the Agency tracts)	in the Agency tracts		st_list_archived-007	1
 st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		8	Hill Reddis	1	Hill Reddis			st_list_archived-007	1
 st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		9	Jatapus	1	Jatapus			st_list_archived-007	1
 st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		10	Kammara	1	Kammara			st_list_archived-007	1
@@ -60,7 +60,7 @@ st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		20	Malis	1	Mal
 st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		21	Manna Dhora	1	Manna Dhora			st_list_archived-007	2
 st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		22	Mukha Dhora	1	Mukha Dhora, NookaDhora			st_list_archived-007	2
 st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		22	Nooka Dhora	2	Mukha Dhora, NookaDhora			st_list_archived-007	2
-st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		23	Nayaks (in the Agency tracts)	1	Nayaks (in the Agency tracts)			st_list_archived-007	2
+st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		23	Nayaks	1	Nayaks (in the Agency tracts)	in the Agency tracts		st_list_archived-007	2
 st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		24	Pardhan	1	Pardhan			st_list_archived-007	2
 st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		25	Porja	1	Porja, Bondo Porja, Khond Porja, Parangiperja			st_list_archived-007	2
 st_list_archived-007	2024-11-25	ST	Andhra Pradesh	Andhra Pradesh		25	Bondo Porja	2	Porja, Bondo Porja, Khond Porja, Parangiperja			st_list_archived-007	2
@@ -180,7 +180,7 @@ st_list_archived-007	2024-11-25	ST	Assam	Assam	I. In the autonomous Districts of
 st_list_archived-007	2024-11-25	ST	Assam	Assam	I. In the autonomous Districts of Karbi Anglong and North Cachar Hills.	13	Pawi	1	Pawi			st_list_archived-007	6
 st_list_archived-007	2024-11-25	ST	Assam	Assam	I. In the autonomous Districts of Karbi Anglong and North Cachar Hills.	14	Syntheng	1	Syntheng			st_list_archived-007	6
 st_list_archived-007	2024-11-25	ST	Assam	Assam	I. In the autonomous Districts of Karbi Anglong and North Cachar Hills.	15	Lalung	1	Lalung			st_list_archived-007	6
-st_list_archived-007	2024-11-25	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	1	Barmans in Cachar	1	Barmans in Cachar			st_list_archived-007	6
+st_list_archived-007	2024-11-25	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	1	Barmans	1	Barmans in Cachar	in Cachar		st_list_archived-007	6
 st_list_archived-007	2024-11-25	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	2	Boro	1	Boro, Borokachari			st_list_archived-007	6
 st_list_archived-007	2024-11-25	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	2	Borokachari	2	Boro, Borokachari			st_list_archived-007	6
 st_list_archived-007	2024-11-25	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	3	Deori	1	Deori			st_list_archived-007	6
@@ -503,7 +503,7 @@ st_list_archived-007	2024-11-25	ST	Himachal Pradesh	Himachal Pradesh		9	Beda	2	B
 st_list_archived-007	2024-11-25	ST	Himachal Pradesh	Himachal Pradesh		10	Domba	1	Domba, Gara, Zoba			st_list_archived-007	13
 st_list_archived-007	2024-11-25	ST	Himachal Pradesh	Himachal Pradesh		10	Gara	2	Domba, Gara, Zoba			st_list_archived-007	13
 st_list_archived-007	2024-11-25	ST	Himachal Pradesh	Himachal Pradesh		10	Zoba	3	Domba, Gara, Zoba			st_list_archived-007	13
-st_list_archived-007	2024-11-25	ST	Himachal Pradesh	Himachal Pradesh		11	Hattee of Trans Giri area of Sirmour district	1	Hattee of Trans Giri area of Sirmour district			st_list_archived-007	13
+st_list_archived-007	2024-11-25	ST	Himachal Pradesh	Himachal Pradesh		11	Hattee	1	Hattee of Trans Giri area of Sirmour district	of Trans Giri area of Sirmour district		st_list_archived-007	13
 st_list_archived-007	2024-11-25	ST	Jammu and Kashmir	Jammu & Kashmir		1	Bakarwal	1	Bakarwal			st_list_archived-007	14
 st_list_archived-007	2024-11-25	ST	Jammu and Kashmir	Jammu & Kashmir		2	Balti	1	Balti			st_list_archived-007	14
 st_list_archived-007	2024-11-25	ST	Jammu and Kashmir	Jammu & Kashmir		3	Beda	1	Beda			st_list_archived-007	14
@@ -1540,7 +1540,7 @@ st_list_archived-007	2024-11-25	ST	Rajasthan	Rajasthan		4	Dhanka	1	Dhanka, Tadvi
 st_list_archived-007	2024-11-25	ST	Rajasthan	Rajasthan		4	Tadvi	2	Dhanka, Tadvi, Tetaria, Valvi			st_list_archived-007	36
 st_list_archived-007	2024-11-25	ST	Rajasthan	Rajasthan		4	Tetaria	3	Dhanka, Tadvi, Tetaria, Valvi			st_list_archived-007	36
 st_list_archived-007	2024-11-25	ST	Rajasthan	Rajasthan		4	Valvi	4	Dhanka, Tadvi, Tetaria, Valvi			st_list_archived-007	36
-st_list_archived-007	2024-11-25	ST	Rajasthan	Rajasthan		5	Garasia	1	Garasia (excluding Rajput Garasia)	excluding Rajput Garasia		st_list_archived-007	36
+st_list_archived-007	2024-11-25	ST	Rajasthan	Rajasthan		5	Garasia (excluding Rajput Garasia)	1	Garasia (excluding Rajput Garasia)			st_list_archived-007	36
 st_list_archived-007	2024-11-25	ST	Rajasthan	Rajasthan		6	Kathodi	1	Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari			st_list_archived-007	36
 st_list_archived-007	2024-11-25	ST	Rajasthan	Rajasthan		6	Katkari	2	Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari			st_list_archived-007	36
 st_list_archived-007	2024-11-25	ST	Rajasthan	Rajasthan		6	Dhor Kathodi	3	Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari			st_list_archived-007	36
@@ -1635,7 +1635,7 @@ st_list_archived-007	2024-11-25	ST	Telangana	Telangana		6	Gond	1	Gond, Naikpod, 
 st_list_archived-007	2024-11-25	ST	Telangana	Telangana		6	Naikpod	2	Gond, Naikpod, Rajgond, Koitur			st_list_archived-007	39
 st_list_archived-007	2024-11-25	ST	Telangana	Telangana		6	Rajgond	3	Gond, Naikpod, Rajgond, Koitur			st_list_archived-007	39
 st_list_archived-007	2024-11-25	ST	Telangana	Telangana		6	Koitur	4	Gond, Naikpod, Rajgond, Koitur			st_list_archived-007	39
-st_list_archived-007	2024-11-25	ST	Telangana	Telangana		7	Goudu (in the Agency tracts)	1	Goudu (in the Agency tracts)			st_list_archived-007	39
+st_list_archived-007	2024-11-25	ST	Telangana	Telangana		7	Goudu	1	Goudu (in the Agency tracts)	in the Agency tracts		st_list_archived-007	39
 st_list_archived-007	2024-11-25	ST	Telangana	Telangana		8	Hill Reddis	1	Hill Reddis			st_list_archived-007	39
 st_list_archived-007	2024-11-25	ST	Telangana	Telangana		9	Jatapus	1	Jatapus			st_list_archived-007	39
 st_list_archived-007	2024-11-25	ST	Telangana	Telangana		10	Kammara	1	Kammara			st_list_archived-007	39
@@ -1679,7 +1679,7 @@ st_list_archived-007	2024-11-25	ST	Telangana	Telangana		19	Kulia	1	Kulia			st_li
 st_list_archived-007	2024-11-25	ST	Telangana	Telangana		20	Manna Dhora	1	Manna Dhora			st_list_archived-007	39
 st_list_archived-007	2024-11-25	ST	Telangana	Telangana		21	Mukha Dhora	1	Mukha Dhora, NookaDhora			st_list_archived-007	39
 st_list_archived-007	2024-11-25	ST	Telangana	Telangana		21	Nooka Dhora	2	Mukha Dhora, NookaDhora			st_list_archived-007	39
-st_list_archived-007	2024-11-25	ST	Telangana	Telangana		22	Nayaks (in the Agency tracts)	1	Nayaks (in the Agency tracts)			st_list_archived-007	39
+st_list_archived-007	2024-11-25	ST	Telangana	Telangana		22	Nayaks	1	Nayaks (in the Agency tracts)	in the Agency tracts		st_list_archived-007	39
 st_list_archived-007	2024-11-25	ST	Telangana	Telangana		23	Pardhan	1	Pardhan			st_list_archived-007	39
 st_list_archived-007	2024-11-25	ST	Telangana	Telangana		24	Porja	1	Porja, Parangiperja			st_list_archived-007	39
 st_list_archived-007	2024-11-25	ST	Telangana	Telangana		24	Parangiperja	2	Porja, Parangiperja			st_list_archived-007	39
@@ -1887,7 +1887,7 @@ st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		6	Gond	1	Gond, 
 st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		6	Naikpod	2	Gond, Naikpod, Rajgond, Koitur			st_list_current-072	1
 st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		6	Rajgond	3	Gond, Naikpod, Rajgond, Koitur			st_list_current-072	1
 st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		6	Koitur	4	Gond, Naikpod, Rajgond, Koitur			st_list_current-072	1
-st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		7	Goudu (in the Agency tracts)	1	Goudu (in the Agency tracts)			st_list_current-072	1
+st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		7	Goudu	1	Goudu (in the Agency tracts)	in the Agency tracts		st_list_current-072	1
 st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		8	Hill Reddis	1	Hill Reddis			st_list_current-072	1
 st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		9	Jatapus	1	Jatapus			st_list_current-072	1
 st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		10	Kammara	1	Kammara			st_list_current-072	1
@@ -1932,7 +1932,7 @@ st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		20	Malis	1	Mali
 st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		21	Manna Dhora	1	Manna Dhora			st_list_current-072	2
 st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		22	Mukha Dhora	1	Mukha Dhora, Nooka Dhora			st_list_current-072	2
 st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		22	Nooka Dhora	2	Mukha Dhora, Nooka Dhora			st_list_current-072	2
-st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		23	Nayaks (in the Agency tracts)	1	Nayaks (in the Agency tracts)			st_list_current-072	2
+st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		23	Nayaks	1	Nayaks (in the Agency tracts)	in the Agency tracts		st_list_current-072	2
 st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		24	Pardhan	1	Pardhan			st_list_current-072	2
 st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		25	Porja	1	Porja, Bondo Porja, Khond Porja, Parangiperja			st_list_current-072	2
 st_list_current-072	2025-09-26	ST	Andhra Pradesh	Andhra Pradesh		25	Bondo Porja	2	Porja, Bondo Porja, Khond Porja, Parangiperja			st_list_current-072	2
@@ -2052,7 +2052,7 @@ st_list_current-072	2025-09-26	ST	Assam	Assam	I. In the autonomous Districts of 
 st_list_current-072	2025-09-26	ST	Assam	Assam	I. In the autonomous Districts of Karbi Anglong and North Cachar Hills.	13	Pawi	1	Pawi			st_list_current-072	6
 st_list_current-072	2025-09-26	ST	Assam	Assam	I. In the autonomous Districts of Karbi Anglong and North Cachar Hills.	14	Syntheng	1	Syntheng			st_list_current-072	6
 st_list_current-072	2025-09-26	ST	Assam	Assam	I. In the autonomous Districts of Karbi Anglong and North Cachar Hills.	15	Lalung	1	Lalung			st_list_current-072	6
-st_list_current-072	2025-09-26	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	1	Barmans in Cachar	1	Barmans in Cachar			st_list_current-072	6
+st_list_current-072	2025-09-26	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	1	Barmans	1	Barmans in Cachar	in Cachar		st_list_current-072	6
 st_list_current-072	2025-09-26	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	2	Boro	1	Boro, Boro kachari			st_list_current-072	6
 st_list_current-072	2025-09-26	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	2	Borokachari	2	Boro, Boro kachari		Boro kachari -> Borokachari	st_list_current-072	6
 st_list_current-072	2025-09-26	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	3	Deori	1	Deori			st_list_current-072	6
@@ -2375,7 +2375,7 @@ st_list_current-072	2025-09-26	ST	Himachal Pradesh	Himachal Pradesh		9	Beda	2	Be
 st_list_current-072	2025-09-26	ST	Himachal Pradesh	Himachal Pradesh		10	Domba	1	Domba, Gara, Zoba			st_list_current-072	13
 st_list_current-072	2025-09-26	ST	Himachal Pradesh	Himachal Pradesh		10	Gara	2	Domba, Gara, Zoba			st_list_current-072	13
 st_list_current-072	2025-09-26	ST	Himachal Pradesh	Himachal Pradesh		10	Zoba	3	Domba, Gara, Zoba			st_list_current-072	13
-st_list_current-072	2025-09-26	ST	Himachal Pradesh	Himachal Pradesh		11	Hattee of Trans Giri area of Sirmour district	1	Hattee of Trans Giri area of Sirmour district			st_list_current-072	13
+st_list_current-072	2025-09-26	ST	Himachal Pradesh	Himachal Pradesh		11	Hattee	1	Hattee of Trans Giri area of Sirmour district	of Trans Giri area of Sirmour district		st_list_current-072	13
 st_list_current-072	2025-09-26	ST	Jammu and Kashmir	Jammu & Kashmir		1	Bakarwal	1	Bakarwal			st_list_current-072	14
 st_list_current-072	2025-09-26	ST	Jammu and Kashmir	Jammu & Kashmir		2	Balti	1	Balti			st_list_current-072	14
 st_list_current-072	2025-09-26	ST	Jammu and Kashmir	Jammu & Kashmir		3	Beda	1	Beda			st_list_current-072	14
@@ -3412,7 +3412,7 @@ st_list_current-072	2025-09-26	ST	Rajasthan	Rajasthan		4	Dhanka	1	Dhanka, Tadvi,
 st_list_current-072	2025-09-26	ST	Rajasthan	Rajasthan		4	Tadvi	2	Dhanka, Tadvi, Tetaria, Valvi			st_list_current-072	36
 st_list_current-072	2025-09-26	ST	Rajasthan	Rajasthan		4	Tetaria	3	Dhanka, Tadvi, Tetaria, Valvi			st_list_current-072	36
 st_list_current-072	2025-09-26	ST	Rajasthan	Rajasthan		4	Valvi	4	Dhanka, Tadvi, Tetaria, Valvi			st_list_current-072	36
-st_list_current-072	2025-09-26	ST	Rajasthan	Rajasthan		5	Garasia	1	Garasia (excluding Rajput Garasia)	excluding Rajput Garasia		st_list_current-072	36
+st_list_current-072	2025-09-26	ST	Rajasthan	Rajasthan		5	Garasia (excluding Rajput Garasia)	1	Garasia (excluding Rajput Garasia)			st_list_current-072	36
 st_list_current-072	2025-09-26	ST	Rajasthan	Rajasthan		6	Kathodi	1	Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari			st_list_current-072	36
 st_list_current-072	2025-09-26	ST	Rajasthan	Rajasthan		6	Katkari	2	Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari			st_list_current-072	36
 st_list_current-072	2025-09-26	ST	Rajasthan	Rajasthan		6	Dhor Kathodi	3	Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari			st_list_current-072	36
@@ -3507,7 +3507,7 @@ st_list_current-072	2025-09-26	ST	Telangana	Telangana		6	Gond	1	Gond, Naikpod, R
 st_list_current-072	2025-09-26	ST	Telangana	Telangana		6	Naikpod	2	Gond, Naikpod, Rajgond, Koitur			st_list_current-072	39
 st_list_current-072	2025-09-26	ST	Telangana	Telangana		6	Rajgond	3	Gond, Naikpod, Rajgond, Koitur			st_list_current-072	39
 st_list_current-072	2025-09-26	ST	Telangana	Telangana		6	Koitur	4	Gond, Naikpod, Rajgond, Koitur			st_list_current-072	39
-st_list_current-072	2025-09-26	ST	Telangana	Telangana		7	Goudu (in the Agency tracts)	1	Goudu (in the Agency tracts)			st_list_current-072	39
+st_list_current-072	2025-09-26	ST	Telangana	Telangana		7	Goudu	1	Goudu (in the Agency tracts)	in the Agency tracts		st_list_current-072	39
 st_list_current-072	2025-09-26	ST	Telangana	Telangana		8	Hill Reddis	1	Hill Reddis			st_list_current-072	39
 st_list_current-072	2025-09-26	ST	Telangana	Telangana		9	Jatapus	1	Jatapus			st_list_current-072	39
 st_list_current-072	2025-09-26	ST	Telangana	Telangana		10	Kammara	1	Kammara			st_list_current-072	39
@@ -3551,7 +3551,7 @@ st_list_current-072	2025-09-26	ST	Telangana	Telangana		19	Kulia	1	Kulia			st_lis
 st_list_current-072	2025-09-26	ST	Telangana	Telangana		20	Manna Dhora	1	Manna Dhora			st_list_current-072	39
 st_list_current-072	2025-09-26	ST	Telangana	Telangana		21	Mukha Dhora	1	Mukha Dhora, Nooka Dhora			st_list_current-072	39
 st_list_current-072	2025-09-26	ST	Telangana	Telangana		21	Nooka Dhora	2	Mukha Dhora, Nooka Dhora			st_list_current-072	39
-st_list_current-072	2025-09-26	ST	Telangana	Telangana		22	Nayaks (in the Agency tracts)	1	Nayaks (in the Agency tracts)			st_list_current-072	39
+st_list_current-072	2025-09-26	ST	Telangana	Telangana		22	Nayaks	1	Nayaks (in the Agency tracts)	in the Agency tracts		st_list_current-072	39
 st_list_current-072	2025-09-26	ST	Telangana	Telangana		23	Pardhan	1	Pardhan			st_list_current-072	39
 st_list_current-072	2025-09-26	ST	Telangana	Telangana		24	Porja	1	Porja, Parangiperja			st_list_current-072	39
 st_list_current-072	2025-09-26	ST	Telangana	Telangana		24	Parangiperja	2	Porja, Parangiperja			st_list_current-072	39
@@ -3759,7 +3759,7 @@ st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		6	Gond	1	Gond, Naikpod,
 st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		6	Naikpod	2	Gond, Naikpod, Rajgond, Koitur			st_list_prior-073	1
 st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		6	Rajgond	3	Gond, Naikpod, Rajgond, Koitur			st_list_prior-073	1
 st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		6	Koitur	4	Gond, Naikpod, Rajgond, Koitur			st_list_prior-073	1
-st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		7	Goudu (in the Agency tracts)	1	Goudu (in the Agency tracts)			st_list_prior-073	1
+st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		7	Goudu	1	Goudu (in the Agency tracts)	in the Agency tracts		st_list_prior-073	1
 st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		8	Hill Reddis	1	Hill Reddis			st_list_prior-073	1
 st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		9	Jatapus	1	Jatapus			st_list_prior-073	1
 st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		10	Kammara	1	Kammara			st_list_prior-073	1
@@ -3804,7 +3804,7 @@ st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		20	Malis	1	Malis			st_l
 st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		21	Manna Dhora	1	Manna Dhora			st_list_prior-073	2
 st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		22	Mukha Dhora	1	Mukha Dhora, NookaDhora			st_list_prior-073	2
 st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		22	Nooka Dhora	2	Mukha Dhora, NookaDhora			st_list_prior-073	2
-st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		23	Nayaks (in the Agency tracts)	1	Nayaks (in the Agency tracts)			st_list_prior-073	2
+st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		23	Nayaks	1	Nayaks (in the Agency tracts)	in the Agency tracts		st_list_prior-073	2
 st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		24	Pardhan	1	Pardhan			st_list_prior-073	2
 st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		25	Porja	1	Porja, Bondo Porja, Khond Porja, Parangiperja			st_list_prior-073	2
 st_list_prior-073	2024	ST	Andhra Pradesh	Andhra Pradesh		25	Bondo Porja	2	Porja, Bondo Porja, Khond Porja, Parangiperja			st_list_prior-073	2
@@ -3924,7 +3924,7 @@ st_list_prior-073	2024	ST	Assam	Assam	I. In the autonomous Districts of Karbi An
 st_list_prior-073	2024	ST	Assam	Assam	I. In the autonomous Districts of Karbi Anglong and North Cachar Hills.	13	Pawi	1	Pawi			st_list_prior-073	6
 st_list_prior-073	2024	ST	Assam	Assam	I. In the autonomous Districts of Karbi Anglong and North Cachar Hills.	14	Syntheng	1	Syntheng			st_list_prior-073	6
 st_list_prior-073	2024	ST	Assam	Assam	I. In the autonomous Districts of Karbi Anglong and North Cachar Hills.	15	Lalung	1	Lalung			st_list_prior-073	6
-st_list_prior-073	2024	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	1	Barmans in Cachar	1	Barmans in Cachar			st_list_prior-073	6
+st_list_prior-073	2024	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	1	Barmans	1	Barmans in Cachar	in Cachar		st_list_prior-073	6
 st_list_prior-073	2024	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	2	Boro	1	Boro, Borokachari			st_list_prior-073	6
 st_list_prior-073	2024	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	2	Borokachari	2	Boro, Borokachari			st_list_prior-073	6
 st_list_prior-073	2024	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	3	Deori	1	Deori			st_list_prior-073	6
@@ -4247,7 +4247,7 @@ st_list_prior-073	2024	ST	Himachal Pradesh	Himachal Pradesh		9	Beda	2	Beta, Beda
 st_list_prior-073	2024	ST	Himachal Pradesh	Himachal Pradesh		10	Domba	1	Domba, Gara, Zoba			st_list_prior-073	13
 st_list_prior-073	2024	ST	Himachal Pradesh	Himachal Pradesh		10	Gara	2	Domba, Gara, Zoba			st_list_prior-073	13
 st_list_prior-073	2024	ST	Himachal Pradesh	Himachal Pradesh		10	Zoba	3	Domba, Gara, Zoba			st_list_prior-073	13
-st_list_prior-073	2024	ST	Himachal Pradesh	Himachal Pradesh		11	Hattee of Trans Giri area of Sirmour district	1	Hattee of Trans Giri area of Sirmour district			st_list_prior-073	13
+st_list_prior-073	2024	ST	Himachal Pradesh	Himachal Pradesh		11	Hattee	1	Hattee of Trans Giri area of Sirmour district	of Trans Giri area of Sirmour district		st_list_prior-073	13
 st_list_prior-073	2024	ST	Jammu and Kashmir	Jammu & Kashmir		1	Bakarwal	1	Bakarwal			st_list_prior-073	14
 st_list_prior-073	2024	ST	Jammu and Kashmir	Jammu & Kashmir		2	Balti	1	Balti			st_list_prior-073	14
 st_list_prior-073	2024	ST	Jammu and Kashmir	Jammu & Kashmir		3	Beda	1	Beda			st_list_prior-073	14
@@ -5284,7 +5284,7 @@ st_list_prior-073	2024	ST	Rajasthan	Rajasthan		4	Dhanka	1	Dhanka, Tadvi, Tetaria
 st_list_prior-073	2024	ST	Rajasthan	Rajasthan		4	Tadvi	2	Dhanka, Tadvi, Tetaria, Valvi			st_list_prior-073	36
 st_list_prior-073	2024	ST	Rajasthan	Rajasthan		4	Tetaria	3	Dhanka, Tadvi, Tetaria, Valvi			st_list_prior-073	36
 st_list_prior-073	2024	ST	Rajasthan	Rajasthan		4	Valvi	4	Dhanka, Tadvi, Tetaria, Valvi			st_list_prior-073	36
-st_list_prior-073	2024	ST	Rajasthan	Rajasthan		5	Garasia	1	Garasia (excluding Rajput Garasia)	excluding Rajput Garasia		st_list_prior-073	36
+st_list_prior-073	2024	ST	Rajasthan	Rajasthan		5	Garasia (excluding Rajput Garasia)	1	Garasia (excluding Rajput Garasia)			st_list_prior-073	36
 st_list_prior-073	2024	ST	Rajasthan	Rajasthan		6	Kathodi	1	Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari			st_list_prior-073	36
 st_list_prior-073	2024	ST	Rajasthan	Rajasthan		6	Katkari	2	Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari			st_list_prior-073	36
 st_list_prior-073	2024	ST	Rajasthan	Rajasthan		6	Dhor Kathodi	3	Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari			st_list_prior-073	36
@@ -5379,7 +5379,7 @@ st_list_prior-073	2024	ST	Telangana	Telangana		6	Gond	1	Gond, Naikpod, Rajgond, 
 st_list_prior-073	2024	ST	Telangana	Telangana		6	Naikpod	2	Gond, Naikpod, Rajgond, Koitur			st_list_prior-073	39
 st_list_prior-073	2024	ST	Telangana	Telangana		6	Rajgond	3	Gond, Naikpod, Rajgond, Koitur			st_list_prior-073	39
 st_list_prior-073	2024	ST	Telangana	Telangana		6	Koitur	4	Gond, Naikpod, Rajgond, Koitur			st_list_prior-073	39
-st_list_prior-073	2024	ST	Telangana	Telangana		7	Goudu (in the Agency tracts)	1	Goudu (in the Agency tracts)			st_list_prior-073	39
+st_list_prior-073	2024	ST	Telangana	Telangana		7	Goudu	1	Goudu (in the Agency tracts)	in the Agency tracts		st_list_prior-073	39
 st_list_prior-073	2024	ST	Telangana	Telangana		8	Hill Reddis	1	Hill Reddis			st_list_prior-073	39
 st_list_prior-073	2024	ST	Telangana	Telangana		9	Jatapus	1	Jatapus			st_list_prior-073	39
 st_list_prior-073	2024	ST	Telangana	Telangana		10	Kammara	1	Kammara			st_list_prior-073	39
@@ -5424,7 +5424,7 @@ st_list_prior-073	2024	ST	Telangana	Telangana		20	Malis	1	Malis (Rangareddi Adil
 st_list_prior-073	2024	ST	Telangana	Telangana		21	Manna Dhora	1	Manna Dhora			st_list_prior-073	39
 st_list_prior-073	2024	ST	Telangana	Telangana		22	Mukha Dhora	1	Mukha Dhora, NookaDhora			st_list_prior-073	39
 st_list_prior-073	2024	ST	Telangana	Telangana		22	Nooka Dhora	2	Mukha Dhora, NookaDhora			st_list_prior-073	39
-st_list_prior-073	2024	ST	Telangana	Telangana		23	Nayaks (in the Agency tracts)	1	Nayaks (in the Agency tracts)			st_list_prior-073	39
+st_list_prior-073	2024	ST	Telangana	Telangana		23	Nayaks	1	Nayaks (in the Agency tracts)	in the Agency tracts		st_list_prior-073	39
 st_list_prior-073	2024	ST	Telangana	Telangana		24	Pardhan	1	Pardhan			st_list_prior-073	39
 st_list_prior-073	2024	ST	Telangana	Telangana		25	Porja	1	Porja, Parangiperja			st_list_prior-073	39
 st_list_prior-073	2024	ST	Telangana	Telangana		25	Parangiperja	2	Porja, Parangiperja			st_list_prior-073	39
@@ -5632,7 +5632,7 @@ st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		6	Gond	1	Gond, Na
 st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		6	Naikpod	2	Gond, Naikpod, Rajgond, Koitur			st_list_prior-074	1
 st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		6	Rajgond	3	Gond, Naikpod, Rajgond, Koitur			st_list_prior-074	1
 st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		6	Koitur	4	Gond, Naikpod, Rajgond, Koitur			st_list_prior-074	1
-st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		7	Goudu (in the Agency tracts)	1	Goudu (in the Agency tracts)			st_list_prior-074	1
+st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		7	Goudu	1	Goudu (in the Agency tracts)	in the Agency tracts		st_list_prior-074	1
 st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		8	Hill Reddis	1	Hill Reddis			st_list_prior-074	1
 st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		9	Jatapus	1	Jatapus			st_list_prior-074	1
 st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		10	Kammara	1	Kammara			st_list_prior-074	1
@@ -5677,7 +5677,7 @@ st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		20	Malis	1	Malis	
 st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		21	Manna Dhora	1	Manna Dhora			st_list_prior-074	1
 st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		22	Mukha Dhora	1	Mukha Dhora, Nooka Dhora			st_list_prior-074	1
 st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		22	Nooka Dhora	2	Mukha Dhora, Nooka Dhora			st_list_prior-074	1
-st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		23	Nayaks (in the Agency tracts)	1	Nayaks (in the Agency tracts)			st_list_prior-074	1
+st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		23	Nayaks	1	Nayaks (in the Agency tracts)	in the Agency tracts		st_list_prior-074	1
 st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		24	Pardhan	1	Pardhan			st_list_prior-074	1
 st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		25	Porja	1	Porja, Parangiperja			st_list_prior-074	1
 st_list_prior-074	2023-08-04	ST	Andhra Pradesh	Andhra Pradesh		25	Parangiperja	2	Porja, Parangiperja			st_list_prior-074	1
@@ -5794,7 +5794,7 @@ st_list_prior-074	2023-08-04	ST	Assam	Assam	I. In the autonomous Districts of Ka
 st_list_prior-074	2023-08-04	ST	Assam	Assam	I. In the autonomous Districts of Karbi Anglong and North Cachar Hills.	13	Pawi	1	Pawi			st_list_prior-074	4
 st_list_prior-074	2023-08-04	ST	Assam	Assam	I. In the autonomous Districts of Karbi Anglong and North Cachar Hills.	14	Syntheng	1	Syntheng			st_list_prior-074	4
 st_list_prior-074	2023-08-04	ST	Assam	Assam	I. In the autonomous Districts of Karbi Anglong and North Cachar Hills.	15	Lalung	1	Lalung			st_list_prior-074	4
-st_list_prior-074	2023-08-04	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	1	Barmans in Cachar	1	Barmans in Cachar			st_list_prior-074	4
+st_list_prior-074	2023-08-04	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	1	Barmans	1	Barmans in Cachar	in Cachar		st_list_prior-074	4
 st_list_prior-074	2023-08-04	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	2	Boro	1	Boro, Borokachari			st_list_prior-074	4
 st_list_prior-074	2023-08-04	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	2	Borokachari	2	Boro, Borokachari			st_list_prior-074	4
 st_list_prior-074	2023-08-04	ST	Assam	Assam	II. In the State of Assam including the Bodoland Territorial Areas District and excluding the autonomous districts of Karbi Anglong and North Cachar Hills:	3	Deori	1	Deori			st_list_prior-074	4
@@ -6117,7 +6117,7 @@ st_list_prior-074	2023-08-04	ST	Himachal Pradesh	Himachal Pradesh		9	Beda	2	Beta
 st_list_prior-074	2023-08-04	ST	Himachal Pradesh	Himachal Pradesh		10	Domba	1	Domba, Gara, Zoba			st_list_prior-074	9
 st_list_prior-074	2023-08-04	ST	Himachal Pradesh	Himachal Pradesh		10	Gara	2	Domba, Gara, Zoba			st_list_prior-074	9
 st_list_prior-074	2023-08-04	ST	Himachal Pradesh	Himachal Pradesh		10	Zoba	3	Domba, Gara, Zoba			st_list_prior-074	9
-st_list_prior-074	2023-08-04	ST	Himachal Pradesh	Himachal Pradesh		11	Hattee of Trans Giri area of Sirmour district	1	Hattee of Trans Giri area of Sirmour district			st_list_prior-074	10
+st_list_prior-074	2023-08-04	ST	Himachal Pradesh	Himachal Pradesh		11	Hattee	1	Hattee of Trans Giri area of Sirmour district	of Trans Giri area of Sirmour district		st_list_prior-074	10
 st_list_prior-074	2023-08-04	ST	Jammu and Kashmir	Jammu & Kashmir		1	Balti	1	Balti			st_list_prior-074	10
 st_list_prior-074	2023-08-04	ST	Jammu and Kashmir	Jammu & Kashmir		2	Beda	1	Beda			st_list_prior-074	10
 st_list_prior-074	2023-08-04	ST	Jammu and Kashmir	Jammu & Kashmir		3	Bot	1	Bot, Boto			st_list_prior-074	10
@@ -7100,7 +7100,7 @@ st_list_prior-074	2023-08-04	ST	Rajasthan	Rajasthan		4	Dhanka	1	Dhanka, Tadvi, T
 st_list_prior-074	2023-08-04	ST	Rajasthan	Rajasthan		4	Tadvi	2	Dhanka, Tadvi, Tetaria, Valvi			st_list_prior-074	25
 st_list_prior-074	2023-08-04	ST	Rajasthan	Rajasthan		4	Tetaria	3	Dhanka, Tadvi, Tetaria, Valvi			st_list_prior-074	25
 st_list_prior-074	2023-08-04	ST	Rajasthan	Rajasthan		4	Valvi	4	Dhanka, Tadvi, Tetaria, Valvi			st_list_prior-074	25
-st_list_prior-074	2023-08-04	ST	Rajasthan	Rajasthan		5	Garasia	1	Garasia (excluding Rajput Garasia)	excluding Rajput Garasia		st_list_prior-074	25
+st_list_prior-074	2023-08-04	ST	Rajasthan	Rajasthan		5	Garasia (excluding Rajput Garasia)	1	Garasia (excluding Rajput Garasia)			st_list_prior-074	25
 st_list_prior-074	2023-08-04	ST	Rajasthan	Rajasthan		6	Kathodi	1	Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari			st_list_prior-074	25
 st_list_prior-074	2023-08-04	ST	Rajasthan	Rajasthan		6	Katkari	2	Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari			st_list_prior-074	25
 st_list_prior-074	2023-08-04	ST	Rajasthan	Rajasthan		6	Dhor Kathodi	3	Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari			st_list_prior-074	25
@@ -7195,7 +7195,7 @@ st_list_prior-074	2023-08-04	ST	Telangana	Telangana		6	Gond	1	Gond, Naikpod, Raj
 st_list_prior-074	2023-08-04	ST	Telangana	Telangana		6	Naikpod	2	Gond, Naikpod, Rajgond, Koitur			st_list_prior-074	27
 st_list_prior-074	2023-08-04	ST	Telangana	Telangana		6	Rajgond	3	Gond, Naikpod, Rajgond, Koitur			st_list_prior-074	27
 st_list_prior-074	2023-08-04	ST	Telangana	Telangana		6	Koitur	4	Gond, Naikpod, Rajgond, Koitur			st_list_prior-074	27
-st_list_prior-074	2023-08-04	ST	Telangana	Telangana		7	Goudu (in the Agency tracts)	1	Goudu (in the Agency tracts)			st_list_prior-074	27
+st_list_prior-074	2023-08-04	ST	Telangana	Telangana		7	Goudu	1	Goudu (in the Agency tracts)	in the Agency tracts		st_list_prior-074	27
 st_list_prior-074	2023-08-04	ST	Telangana	Telangana		8	Hill Reddis	1	Hill Reddis			st_list_prior-074	27
 st_list_prior-074	2023-08-04	ST	Telangana	Telangana		9	Jatapus	1	Jatapus			st_list_prior-074	27
 st_list_prior-074	2023-08-04	ST	Telangana	Telangana		10	Kammara	1	Kammara			st_list_prior-074	27
@@ -7239,7 +7239,7 @@ st_list_prior-074	2023-08-04	ST	Telangana	Telangana		19	Kulia	1	Kulia			st_list_
 st_list_prior-074	2023-08-04	ST	Telangana	Telangana		20	Manna Dhora	1	Manna Dhora			st_list_prior-074	28
 st_list_prior-074	2023-08-04	ST	Telangana	Telangana		21	Mukha Dhora	1	Mukha Dhora, Nooka Dhora			st_list_prior-074	28
 st_list_prior-074	2023-08-04	ST	Telangana	Telangana		21	Nooka Dhora	2	Mukha Dhora, Nooka Dhora			st_list_prior-074	28
-st_list_prior-074	2023-08-04	ST	Telangana	Telangana		22	Nayaks (in the Agency tracts)	1	Nayaks (in the Agency tracts)			st_list_prior-074	28
+st_list_prior-074	2023-08-04	ST	Telangana	Telangana		22	Nayaks	1	Nayaks (in the Agency tracts)	in the Agency tracts		st_list_prior-074	28
 st_list_prior-074	2023-08-04	ST	Telangana	Telangana		23	Pardhan	1	Pardhan			st_list_prior-074	28
 st_list_prior-074	2023-08-04	ST	Telangana	Telangana		24	Porja	1	Porja, Parangiperja			st_list_prior-074	28
 st_list_prior-074	2023-08-04	ST	Telangana	Telangana		24	Parangiperja	2	Porja, Parangiperja			st_list_prior-074	28

@@ -232,9 +232,16 @@ INCLUDING = re.compile(r"\bincluding(?: the following sub-\s*tribes)?\s*:\s*-?",
 # restriction, so it is split off into its own column.
 AREA = re.compile(
     r"\(([^()]*\b(?:district|districts|taluk|taluka|tahsil|tehsil|sub-division|"
-    r"division|block|region|area|areas|excluding|including the|forests|nesses)\b[^()]*)\)",
+    r"division|block|region|area|areas|Agency tracts|forests|nesses)\b[^()]*)\)",
     re.I,
 )
+
+# A bare "in" or "of" also occurs in descriptive names. Limit the
+# unparenthesized split to the two phrases printed in these four editions.
+INLINE_PLACES = {
+    "Barmans in Cachar": "in Cachar",
+    "Hattee of Trans Giri area of Sirmour district": "of Trans Giri area of Sirmour district",
+}
 
 # Long restrictions are set in square brackets and enumerate places inside them:
 # Pardhi "[In (i) Bastar, ... and (viii) Dhamtari ... district]". Every square
@@ -501,6 +508,10 @@ def parse(path: Path, source_id: str, errata: list[dict]) -> tuple[list[dict], l
         printed = row.pop("text")
         restrictions = [m.group(1).strip() for m in BRACKETED.finditer(printed)]
         without = BRACKETED.sub(" ", printed)
+        if printed in INLINE_PLACES:
+            place = INLINE_PLACES[printed]
+            restrictions.append(place)
+            without = printed.removesuffix(place).strip()
         restrictions += [m.group(1).strip() for m in AREA.finditer(without)]
         row["area_restriction"] = " | ".join(restrictions)
         without = AREA.sub(" ", without)
@@ -565,6 +576,8 @@ def main() -> None:
         live = [r for r in parsed if r["synonym"]]
         entries = {(r["state"], r["section"], r["entry_no"]) for r in live}
         states = {r["state"] for r in parsed if r["state"]}
+        area_rows = [r for r in live if r["area_restriction"]]
+        area_entries = {(r["state"], r["section"], r["entry_no"]) for r in area_rows}
         summary.append(
             {
                 "edition_id": record["source_id"],
@@ -573,9 +586,10 @@ def main() -> None:
                 "n_entries": len(entries),
                 "n_omitted": sum(1 for r in parsed if r["synonym_rank"] == 0),
                 "n_synonyms": len(live),
-                "n_area_restricted": sum(1 for r in live if r["area_restriction"]),
                 "n_corrected": 0,
                 "barren_pages": ",".join(barren),
+                "n_area_entries": len(area_entries),
+                "n_area_synonyms": len(area_rows),
             }
         )
 

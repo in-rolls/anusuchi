@@ -92,11 +92,13 @@ is legally **not** SC, while `କନ୍ଧ ଖ୍ରୀଷ୍ଟିୟାନ` �
 still ST. A crosswalk that reads only the caste half of the label gets one of
 those wrong.
 
-**Many entries are scheduled only in named places.** 40 of 756 ST entries carry
-an area restriction: Gujarat's *Kunbi* only in the Dangs district, Andhra's
-*Dhulia, Paiko, Putiya* only in Vishakhapatnam and Vijayanagaram. Category is
-therefore a function of *(label, district)*, not of label alone, which is why
-`area_restriction` is its own column.
+**Many entries are scheduled only in named places.** In the 2025 edition the
+parser extracts place qualifiers for 45 of 756 ST entries, covering 81 synonym
+rows. Examples include Gujarat's *Kunbi* in the Dangs district and Andhra's
+*Dhulia, Paiko, Putiya* in the districts of Vishakhapatnam and Vijayanagaram.
+Check `section` and `name_as_printed` even when `area_restriction` is empty.
+A section heading can apply to many entries. Rajasthan's “excluding Rajput
+Garasia” names a subgroup, so it stays with the name.
 
 ## Pipeline
 
@@ -139,11 +141,17 @@ across 32 States and UTs in the 2025 edition — every State and UT that has
 Scheduled Tribes yields at least one.** It recovers the Order's own synonym lists
 (`Bhottada, Dhotada, Bhotra, Bhatra, Bhattara, Bhotora, Bhatara` is one tribe,
 Odisha entry 5) and the enumerated sub-tribes of the Kuki entries in Assam,
-Meghalaya, Mizoram and Tripura; carries an entry across a page break; splits the
-40 area restrictions, bracketed or parenthesised, into their own column; keeps
-section headings as context, so Assam's two sections each numbered from 1 stay
-apart; records the 16 entries printed `Omitted` as numbering gaps rather than as
-tribes; and picks up the entries the Order prints without a number.
+Meghalaya, Mizoram and Tripura. It carries an entry across a page break and
+keeps section headings as context, so Assam's two sections each numbered from
+1 stay apart. It records the 16 entries printed `Omitted` as numbering gaps and
+picks up the entries the Order prints without a number.
+
+The parser looks for places in brackets and parentheses and splits two phrases
+printed without brackets, “in Cachar” and “of Trans Giri area of Sirmour
+district.” The [parse report](lists/st_parse_report.tsv) counts distinct
+entries with an extracted qualifier in `n_area_entries` and their synonym rows
+in `n_area_synonyms`. Neither count includes a separate search for places in
+section headings.
 
 Files of the same Order are typeset differently, so a tribe present in every
 edition can read as dropped in one and back in the next. Three repairs give
