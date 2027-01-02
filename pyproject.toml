@@ -2,7 +2,7 @@
 name = "anusuchi"
 version = "0.1.0"
 description = "Statutory caste lists for India, stored as published and parsed into rows"
-requires-python = ">=3.11"
+requires-python = ">=3.14"
 license = "MIT"
 authors = [{ name = "Gaurav Sood" }]
 keywords = ["caste", "scheduled castes", "scheduled tribes", "OBC", "gazette", "India"]
@@ -32,7 +32,7 @@ packages = []
 
 [tool.black]
 line-length = 100
-target-version = ["py311"]
+target-version = ["py314"]
 
 [tool.isort]
 profile = "black"
