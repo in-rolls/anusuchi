@@ -12,6 +12,6 @@ test:
 ci: lint test
 
 ci-docker:
-	docker run --rm -v "$(PWD):/workspace" -w /workspace python:3.13-slim sh -c "apt-get update -qq && apt-get install -y -qq --no-install-recommends make >/dev/null && pip install -q -e '.[dev]' && make PY=python ci"
+	docker run --rm -v "$(PWD):/workspace" -w /workspace python:3.14-slim sh -c "apt-get update -qq && apt-get install -y -qq --no-install-recommends make >/dev/null && pip install -q -e '.[dev]' && make PY=python ci"
 
 .PHONY: lint test ci ci-docker
