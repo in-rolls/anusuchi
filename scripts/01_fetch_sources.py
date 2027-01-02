@@ -140,7 +140,7 @@ def wayback_snapshot(url: str, archive: WaybackClient) -> tuple[str, str] | None
             continue
         # The library raises its own errors for archive faults but lets a reset
         # connection through as a plain requests error.
-        except (WaybackException, requests.RequestException):
+        except WaybackException, requests.RequestException:
             return None
         if newest is None:
             return "", ""
